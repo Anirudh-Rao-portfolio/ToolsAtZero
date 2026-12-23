@@ -9,10 +9,12 @@ const toolUrl = "/tools/hash-generator";
 const displayDescription = "Free compute MD5, SHA-1, SHA-256, and SHA-512 hashes in your browser.";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://toolsatzero.com/tools/hash-generator" },
   title: "Free Hash Generator Online | 100% Private | ToolsAtZero",
   description: displayDescription,
   keywords: ["free hash generator","hash generator online","free hash generator online","hash generator tool","client-side hash generator","free online tools","privacy first","no upload","browser tool","ToolsAtZero"],
   openGraph: {
+    images: [{ url: "https://toolsatzero.com/og-image.png", width: 1200, height: 630 }],
     title: "Free Hash Generator Online | 100% Private | ToolsAtZero",
     description: displayDescription,
     url: "https://toolsatzero.com/tools/hash-generator",
@@ -20,6 +22,7 @@ export const metadata: Metadata = {
     type: "website",
   },
   twitter: {
+    images: ["https://toolsatzero.com/og-image.png"],
     card: "summary_large_image",
     title: "Free Hash Generator Online | 100% Private | ToolsAtZero",
     description: displayDescription,

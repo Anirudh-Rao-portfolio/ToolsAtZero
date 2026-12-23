@@ -4,6 +4,8 @@ import { SchemaMarkup } from '@/components/schema-markup';
 import { AeoSection } from '@/components/aeo-section';
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
+  alternates: { canonical: "https://toolsatzero.com/tools/blurred-image-placeholder" },
   title: 'Blurred Image Placeholder Maker — Free Online Tool',
   description: 'Generate tiny blurred CSS placeholder images for progressive loading. Improve layout shift scores and perceived page speeds.',
 };

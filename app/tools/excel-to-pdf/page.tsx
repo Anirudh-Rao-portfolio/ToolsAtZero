@@ -9,10 +9,12 @@ const toolUrl = "/tools/excel-to-pdf";
 const displayDescription = "Free format and export spreadsheet files (.xlsx/.csv) to PDF document layouts.";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://toolsatzero.com/tools/excel-to-pdf" },
   title: "Free Excel to PDF Online | 100% Private | ToolsAtZero",
   description: displayDescription,
   keywords: ["free excel to pdf","excel to pdf online","free excel to pdf online","excel to pdf tool","client-side excel to pdf","free online tools","privacy first","no upload","browser tool","ToolsAtZero"],
   openGraph: {
+    images: [{ url: "https://toolsatzero.com/og-image.png", width: 1200, height: 630 }],
     title: "Free Excel to PDF Online | 100% Private | ToolsAtZero",
     description: displayDescription,
     url: "https://toolsatzero.com/tools/excel-to-pdf",
@@ -20,6 +22,7 @@ export const metadata: Metadata = {
     type: "website",
   },
   twitter: {
+    images: ["https://toolsatzero.com/og-image.png"],
     card: "summary_large_image",
     title: "Free Excel to PDF Online | 100% Private | ToolsAtZero",
     description: displayDescription,

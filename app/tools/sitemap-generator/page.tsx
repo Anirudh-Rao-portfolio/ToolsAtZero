@@ -4,6 +4,8 @@ import { SchemaMarkup } from '@/components/schema-markup';
 import { AeoSection } from '@/components/aeo-section';
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
+  alternates: { canonical: "https://toolsatzero.com/tools/sitemap-generator" },
   title: 'Sitemap XML Builder — Free Sitemap Generator',
   description: 'Generate XML sitemaps for website index structures. Instantly build clean, search-engine compliant XML maps client-side.',
 };

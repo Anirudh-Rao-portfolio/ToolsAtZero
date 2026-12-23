@@ -19,7 +19,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // Hardcode the core static, category, comparison, and guide routes
   const staticPaths = [
     "", // Homepage
+    "/about",
+    "/contact",
     "/best-browser-based-tools",
+    "/best-developer-tools",
     "/best-pdf-tools",
     "/compare",
     "/guides",
@@ -38,6 +41,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/developer-tools",
     "/faq",
     "/guides/how-to-calculate-emi",
+    "/guides/how-to-compress-images",
     "/guides/how-to-convert-png-to-jpg",
     "/guides/how-to-merge-pdf",
     "/guides/json-formatter-explained",
@@ -47,6 +51,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/privacy-policy",
     "/terms",
     "/text-tools",
+    "/time-tools",
+    "/tools",
+    "/tools/image-tools/raw",
     "/web-tools",
   ];
 

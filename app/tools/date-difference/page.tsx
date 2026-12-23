@@ -9,10 +9,12 @@ const toolUrl = "/tools/date-difference";
 const displayDescription = "Free compute the number of years, months, and days between target dates.";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://toolsatzero.com/tools/date-difference" },
   title: "Free Date Difference Calculator Online | 100% Private | ToolsAtZero",
   description: displayDescription,
   keywords: ["free date difference calculator","date difference calculator online","free date difference calculator online","date difference calculator tool","client-side date difference calculator","free online tools","privacy first","no upload","browser tool","ToolsAtZero"],
   openGraph: {
+    images: [{ url: "https://toolsatzero.com/og-image.png", width: 1200, height: 630 }],
     title: "Free Date Difference Calculator Online | 100% Private | ToolsAtZero",
     description: displayDescription,
     url: "https://toolsatzero.com/tools/date-difference",
@@ -20,6 +22,7 @@ export const metadata: Metadata = {
     type: "website",
   },
   twitter: {
+    images: ["https://toolsatzero.com/og-image.png"],
     card: "summary_large_image",
     title: "Free Date Difference Calculator Online | 100% Private | ToolsAtZero",
     description: displayDescription,

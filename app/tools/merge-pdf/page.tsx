@@ -9,10 +9,12 @@ const toolUrl = "/tools/merge-pdf";
 const displayDescription = "Free combine multiple PDF documents into a single organized file.";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://toolsatzero.com/tools/merge-pdf" },
   title: "Free Merge PDF Online | 100% Private | ToolsAtZero",
   description: displayDescription,
   keywords: ["free merge pdf","merge pdf online","free merge pdf online","merge pdf tool","client-side merge pdf","free online tools","privacy first","no upload","browser tool","ToolsAtZero"],
   openGraph: {
+    images: [{ url: "https://toolsatzero.com/og-image.png", width: 1200, height: 630 }],
     title: "Free Merge PDF Online | 100% Private | ToolsAtZero",
     description: displayDescription,
     url: "https://toolsatzero.com/tools/merge-pdf",
@@ -20,6 +22,7 @@ export const metadata: Metadata = {
     type: "website",
   },
   twitter: {
+    images: ["https://toolsatzero.com/og-image.png"],
     card: "summary_large_image",
     title: "Free Merge PDF Online | 100% Private | ToolsAtZero",
     description: displayDescription,

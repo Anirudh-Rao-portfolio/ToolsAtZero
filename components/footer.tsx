@@ -127,13 +127,19 @@ export function Footer() {
               </span>
             </div>
             <p className="text-xs text-muted-foreground max-w-xl text-center md:text-left leading-relaxed">
-              🔒 100% LOCAL PROCESSING: Your documents and snippets never cross a server boundary. Everything runs inside browser sandboxed memory.
+              Local browser processing wherever supported — no unnecessary file uploads. Core tools run in browser memory; optional OCR/AI tools download model or language files on first use, and URL tools fetch only the URL you submit.
             </p>
           </div>
 
           <div className="flex flex-wrap items-center gap-6 text-sm font-mono text-muted-foreground">
             <Link href="/" className="hover:text-foreground transition-colors">
               All Tools
+            </Link>
+            <Link href="/about" className="hover:text-foreground transition-colors">
+              About
+            </Link>
+            <Link href="/contact" className="hover:text-foreground transition-colors">
+              Contact
             </Link>
             <Link href="/compare" className="hover:text-foreground transition-colors">
               Compare
@@ -154,7 +160,7 @@ export function Footer() {
         </div>
 
         <div className="mt-8 pt-6 border-t border-black text-center text-xs text-muted-foreground font-mono">
-          © {new Date().getFullYear()} ToolsAtZero. 100% Client-Side Local Compute Frame.
+          © {new Date().getFullYear()} ToolsAtZero. Local Browser Processing Wherever Supported.
         </div>
       </div>
     </footer>

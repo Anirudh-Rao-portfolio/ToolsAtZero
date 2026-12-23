@@ -9,10 +9,12 @@ const toolUrl = "/tools/html-minifier";
 const displayDescription = "Free minify HTML pages by stripping whitespace characters and comments.";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://toolsatzero.com/tools/html-minifier" },
   title: "Free HTML Minifier Online | 100% Private | ToolsAtZero",
   description: displayDescription,
   keywords: ["free html minifier","html minifier online","free html minifier online","html minifier tool","client-side html minifier","free online tools","privacy first","no upload","browser tool","ToolsAtZero"],
   openGraph: {
+    images: [{ url: "https://toolsatzero.com/og-image.png", width: 1200, height: 630 }],
     title: "Free HTML Minifier Online | 100% Private | ToolsAtZero",
     description: displayDescription,
     url: "https://toolsatzero.com/tools/html-minifier",
@@ -20,6 +22,7 @@ export const metadata: Metadata = {
     type: "website",
   },
   twitter: {
+    images: ["https://toolsatzero.com/og-image.png"],
     card: "summary_large_image",
     title: "Free HTML Minifier Online | 100% Private | ToolsAtZero",
     description: displayDescription,

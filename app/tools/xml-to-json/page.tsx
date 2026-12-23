@@ -9,10 +9,12 @@ const toolUrl = "/tools/xml-to-json";
 const displayDescription = "Free convert XML data structures into clean JSON objects in memory.";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://toolsatzero.com/tools/xml-to-json" },
   title: "Free XML to JSON Online | 100% Private | ToolsAtZero",
   description: displayDescription,
   keywords: ["free xml to json","xml to json online","free xml to json online","xml to json tool","client-side xml to json","free online tools","privacy first","no upload","browser tool","ToolsAtZero"],
   openGraph: {
+    images: [{ url: "https://toolsatzero.com/og-image.png", width: 1200, height: 630 }],
     title: "Free XML to JSON Online | 100% Private | ToolsAtZero",
     description: displayDescription,
     url: "https://toolsatzero.com/tools/xml-to-json",
@@ -20,6 +22,7 @@ export const metadata: Metadata = {
     type: "website",
   },
   twitter: {
+    images: ["https://toolsatzero.com/og-image.png"],
     card: "summary_large_image",
     title: "Free XML to JSON Online | 100% Private | ToolsAtZero",
     description: displayDescription,

@@ -9,10 +9,12 @@ const toolUrl = "/tools/jpg-to-png";
 const displayDescription = "Free convert JPEG files to PNG transparent image structures.";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://toolsatzero.com/tools/jpg-to-png" },
   title: "Free JPG to PNG Online | 100% Private | ToolsAtZero",
   description: displayDescription,
   keywords: ["free jpg to png","jpg to png online","free jpg to png online","jpg to png tool","client-side jpg to png","free online tools","privacy first","no upload","browser tool","ToolsAtZero"],
   openGraph: {
+    images: [{ url: "https://toolsatzero.com/og-image.png", width: 1200, height: 630 }],
     title: "Free JPG to PNG Online | 100% Private | ToolsAtZero",
     description: displayDescription,
     url: "https://toolsatzero.com/tools/jpg-to-png",
@@ -20,6 +22,7 @@ export const metadata: Metadata = {
     type: "website",
   },
   twitter: {
+    images: ["https://toolsatzero.com/og-image.png"],
     card: "summary_large_image",
     title: "Free JPG to PNG Online | 100% Private | ToolsAtZero",
     description: displayDescription,

@@ -9,10 +9,12 @@ const toolUrl = "/tools/csv-to-json";
 const displayDescription = "Free format CSV files into clean JSON arrays locally.";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://toolsatzero.com/tools/csv-to-json" },
   title: "Free CSV to JSON Online | 100% Private | ToolsAtZero",
   description: displayDescription,
   keywords: ["free csv to json","csv to json online","free csv to json online","csv to json tool","client-side csv to json","free online tools","privacy first","no upload","browser tool","ToolsAtZero"],
   openGraph: {
+    images: [{ url: "https://toolsatzero.com/og-image.png", width: 1200, height: 630 }],
     title: "Free CSV to JSON Online | 100% Private | ToolsAtZero",
     description: displayDescription,
     url: "https://toolsatzero.com/tools/csv-to-json",
@@ -20,6 +22,7 @@ export const metadata: Metadata = {
     type: "website",
   },
   twitter: {
+    images: ["https://toolsatzero.com/og-image.png"],
     card: "summary_large_image",
     title: "Free CSV to JSON Online | 100% Private | ToolsAtZero",
     description: displayDescription,

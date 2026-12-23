@@ -4,6 +4,8 @@ import { SchemaMarkup } from '@/components/schema-markup';
 import { AeoSection } from '@/components/aeo-section';
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
+  alternates: { canonical: "https://toolsatzero.com/tools/iso-date-formatter" },
   title: 'ISO 8601 Date Formatter — Standardize Timestamps Online',
   description: 'Convert local times, calendar dates, and custom timestamps into standardized ISO 8601, RFC 3339, and UTC strings. 100% client-side.',
 };

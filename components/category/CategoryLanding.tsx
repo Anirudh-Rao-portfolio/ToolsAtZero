@@ -33,8 +33,13 @@ export default function CategoryLanding({ slug }: CategoryLandingProps) {
     (t) => t.category === config.categoryKey && t.isReady
   );
 
+  // If this is the image tools category landing page, filter out raw converters from the main Browse list to prevent duplication
+  const browseToolsList = slug === "image-tools"
+    ? categoryTools.filter(t => !t.slug.includes("raw/"))
+    : categoryTools;
+
   // Filter tools by search query and letter index
-  const filteredTools = categoryTools.filter((t) => {
+  const filteredTools = browseToolsList.filter((t) => {
     const q = search.toLowerCase().trim();
     const matchesQuery = q
       ? t.name.toLowerCase().includes(q) ||
@@ -148,6 +153,109 @@ export default function CategoryLanding({ slug }: CategoryLandingProps) {
           </div>
         </div>
 
+        {/* Government Document Tools section for Image Tools */}
+        {slug === "image-tools" && (
+          <div className="border border-black p-6 bg-secondary/40 space-y-5">
+            <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 border-b border-black pb-4">
+              <div>
+                <h3 className="font-editorial text-2xl font-bold uppercase tracking-tight">
+                  Government Document Tools
+                </h3>
+                <p className="font-mono text-[10px] text-muted-foreground mt-1 uppercase">
+                  100% client-side photo, signature, passport sheet & document merger utilities
+                </p>
+              </div>
+              <Link
+                href="/tools/pan-card-document-tools"
+                className="border border-black bg-accent px-3 py-1.5 font-mono text-xs font-bold uppercase inline-flex items-center gap-1.5 hover:bg-black hover:text-white transition-colors"
+              >
+                PAN Card Document Hub <ArrowRight size={13} />
+              </Link>
+            </div>
+
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+              {tools
+                .filter((t) =>
+                  [
+                    "pan-card-photo-resize",
+                    "signature-resize",
+                    "passport-photo-maker",
+                    "driving-licence-photo",
+                    "voter-id-photo",
+                    "merge-images-aadhaar",
+                    "pan-card-document-tools",
+                  ].includes(t.slug)
+                )
+                .map((t) => (
+                  <Link
+                    key={t.slug}
+                    href={t.href}
+                    className="editorial-card border border-black bg-background p-4 flex flex-col justify-between gap-2 hover:bg-accent transition-colors"
+                  >
+                    <div className="space-y-1">
+                      <span className="font-mono text-xs font-bold uppercase block">
+                        {t.name}
+                      </span>
+                      <p className="font-mono text-[11px] text-muted-foreground leading-relaxed">
+                        {t.tagline}
+                      </p>
+                    </div>
+                    <span className="font-mono text-[10px] font-bold uppercase inline-flex items-center gap-1">
+                      Open Tool <ArrowRight size={11} />
+                    </span>
+                  </Link>
+                ))}
+            </div>
+          </div>
+        )}
+
+        {/* Flagship RAW Camera Converters section for Image Tools */}
+        {slug === "image-tools" && (
+          <div className="border border-black p-6 bg-accent/5 space-y-6">
+            <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 border-b border-black pb-4">
+              <div>
+                <h3 className="font-editorial text-2xl font-bold uppercase tracking-tight">
+                  RAW Camera Converters
+                </h3>
+                <p className="font-mono text-[9px] text-muted-foreground mt-1 uppercase">
+                  Local browser parsing for Sony, Canon, Nikon, Adobe, and other raw camera images
+                </p>
+              </div>
+              <Link href="/tools/image-tools/raw" className="border border-black bg-background hover:bg-accent text-[11px] py-1.5 px-3 flex items-center gap-1 font-mono uppercase font-bold shrink-0">
+                View All RAW Converters <ArrowRight size={12} />
+              </Link>
+            </div>
+            
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+              {categoryTools
+                .filter(t => t.slug.includes("raw/"))
+                .slice(0, 5)
+                .map((t) => (
+                  <Link
+                    key={t.slug}
+                    href={t.href || `/tools/${t.slug}`}
+                    className="editorial-card p-5 border border-black bg-background hover:bg-accent/15 hover:text-black transition-all flex flex-col justify-between shadow-[2px_2px_0px_0px_rgba(0,0,0,1)] hover:shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] duration-100"
+                  >
+                    <div className="space-y-2">
+                      <div className="flex items-center justify-between">
+                        <h4 className="font-bold text-sm block tracking-tight">
+                          Free {t.name}
+                        </h4>
+                        <span className="bg-green-100 text-green-800 text-[8px] font-mono px-1 py-0.5 border border-green-200 uppercase font-bold">Local</span>
+                      </div>
+                      <p className="text-xs text-muted-foreground leading-relaxed">
+                        {t.description}
+                      </p>
+                    </div>
+                    <span className="font-mono text-[9px] text-muted-foreground text-right mt-6 block">
+                      Open Converter →
+                    </span>
+                  </Link>
+                ))}
+            </div>
+          </div>
+        )}
+
         {/* Search & Alphabetical Filter */}
         <div className="space-y-4 pt-6 border-t border-black">
           <div className="flex flex-col sm:flex-row gap-4 justify-between items-start sm:items-center">
@@ -201,7 +309,7 @@ export default function CategoryLanding({ slug }: CategoryLandingProps) {
           {filteredTools.map((t) => (
             <Link
               key={t.slug}
-              href={`/tools/${t.slug}`}
+              href={t.href || `/tools/${t.slug}`}
               className="editorial-card p-5 border border-black bg-background hover:bg-accent/15 hover:text-black transition-all flex flex-col justify-between shadow-[2px_2px_0px_0px_rgba(0,0,0,1)] hover:shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] duration-100"
             >
               <div className="space-y-2">

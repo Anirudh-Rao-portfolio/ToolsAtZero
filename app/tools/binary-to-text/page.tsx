@@ -4,6 +4,8 @@ import { SchemaMarkup } from '@/components/schema-markup';
 import { AeoSection } from '@/components/aeo-section';
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
+  alternates: { canonical: "https://toolsatzero.com/tools/binary-to-text" },
   title: 'Binary to Text Converter — Decode Binary Streams Online',
   description: 'Convert blocks of binary code (zeros and ones) back into readable ASCII/UTF-8 text characters. 100% client-side parser.',
 };

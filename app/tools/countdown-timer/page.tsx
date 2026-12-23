@@ -4,6 +4,8 @@ import { SchemaMarkup } from '@/components/schema-markup';
 import { AeoSection } from '@/components/aeo-section';
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
+  alternates: { canonical: "https://toolsatzero.com/tools/countdown-timer" },
   title: 'Countdown Timer Generator — Free Online Tool',
   description: 'Generate customizable timers and sound alerts for project deadlines, events, and focus sessions. 100% client-side for precision and privacy.',
 };

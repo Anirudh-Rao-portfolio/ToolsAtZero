@@ -31,12 +31,6 @@ export default function SEOSection({ config }: SEOSectionProps) {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
-          __html: JSON.stringify(schemas.organizationSchema),
-        }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
           __html: JSON.stringify(schemas.websiteSchema),
         }}
       />

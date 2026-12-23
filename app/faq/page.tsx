@@ -55,11 +55,6 @@ const FAQ_ITEMS: FAQItem[] = [
       "Our tools support a wide range of formats depending on the category. PDF tools handle .pdf files. Image tools support PNG, JPEG, WebP, SVG, GIF, BMP, TIFF, and ICO. Developer tools handle JSON, XML, YAML, CSV, TOML, Base64, JWT, and various code formats. Office/Text tools work with plain text, Markdown, and common document formats. Check each tool's interface for specific format details.",
   },
   {
-    question: "How do the AI-powered tools work locally?",
-    answer:
-      "Our AI-powered tools use lightweight machine learning models that run directly in your browser via WebAssembly (WASM) and Web Workers. These models are downloaded once and cached by your browser. Inference (prediction/processing) happens entirely on your device's CPU/GPU — no data is sent to any cloud AI service. This means slower performance compared to cloud AI, but absolute privacy.",
-  },
-  {
     question: "Is there a file size limit?",
     answer:
       "There's no hard limit imposed by ToolsAtZero, but practical limits depend on your device's available RAM and browser memory allocation. Most browsers handle files up to ~500 MB comfortably for simple operations. Complex processing (like AI inference or multi-page PDF manipulation) works best with files under 100 MB. If you encounter slowness or crashes, try a smaller file or close other browser tabs to free memory.",

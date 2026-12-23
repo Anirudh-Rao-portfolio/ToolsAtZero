@@ -17,6 +17,7 @@ export function generateMetadata(): Metadata {
       canonical: `https://toolsatzero.com/${categorySlug}`,
     },
     openGraph: {
+    images: [{ url: "https://toolsatzero.com/og-image.png", width: 1200, height: 630 }],
       title: config.seo.title,
       description: config.seo.metaDescription,
       url: `https://toolsatzero.com/${categorySlug}`,
@@ -24,6 +25,7 @@ export function generateMetadata(): Metadata {
       type: "website",
     },
     twitter: {
+    images: ["https://toolsatzero.com/og-image.png"],
       card: "summary_large_image",
       title: config.seo.title,
       description: config.seo.metaDescription,

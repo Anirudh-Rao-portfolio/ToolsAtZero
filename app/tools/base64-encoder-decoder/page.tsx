@@ -9,10 +9,12 @@ const toolUrl = "/tools/base64-encoder-decoder";
 const displayDescription = "Free encode binary or text files into Base64 format and decode them back.";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://toolsatzero.com/tools/base64-encoder-decoder" },
   title: "Free Base64 Encoder/Decoder Online | 100% Private | ToolsAtZero",
   description: displayDescription,
   keywords: ["free base64 encoder/decoder","base64 encoder/decoder online","free base64 encoder/decoder online","base64 encoder/decoder tool","client-side base64 encoder/decoder","free online tools","privacy first","no upload","browser tool","ToolsAtZero"],
   openGraph: {
+    images: [{ url: "https://toolsatzero.com/og-image.png", width: 1200, height: 630 }],
     title: "Free Base64 Encoder/Decoder Online | 100% Private | ToolsAtZero",
     description: displayDescription,
     url: "https://toolsatzero.com/tools/base64-encoder-decoder",
@@ -20,6 +22,7 @@ export const metadata: Metadata = {
     type: "website",
   },
   twitter: {
+    images: ["https://toolsatzero.com/og-image.png"],
     card: "summary_large_image",
     title: "Free Base64 Encoder/Decoder Online | 100% Private | ToolsAtZero",
     description: displayDescription,

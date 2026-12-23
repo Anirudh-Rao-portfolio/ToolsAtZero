@@ -4,6 +4,8 @@ import { SchemaMarkup } from '@/components/schema-markup';
 import { AeoSection } from '@/components/aeo-section';
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
+  alternates: { canonical: "https://toolsatzero.com/tools/working-days-calculator" },
   title: 'Working Days Calculator — Count Business Days Online',
   description: 'Compute the exact number of working days between two dates. Exclude standard weekends and input custom holidays. 100% client-side.',
 };

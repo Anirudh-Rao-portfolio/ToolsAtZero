@@ -4,6 +4,8 @@ import { SchemaMarkup } from '@/components/schema-markup';
 import { AeoSection } from '@/components/aeo-section';
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
+  alternates: { canonical: "https://toolsatzero.com/tools/text-to-speech" },
   title: 'Text to Speech Generator — Free Client-Side Audio Synthesizer',
   description: 'Convert written text into spoken audio files using local browser speech synthesis APIs. No server upload, completely private.',
 };

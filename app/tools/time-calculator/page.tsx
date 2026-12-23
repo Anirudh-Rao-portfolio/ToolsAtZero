@@ -9,10 +9,12 @@ const toolUrl = "/tools/time-calculator";
 const displayDescription = "Free add or subtract duration offsets from a starting date.";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://toolsatzero.com/tools/time-calculator" },
   title: "Free Add/Subtract Time Online | 100% Private | ToolsAtZero",
   description: displayDescription,
   keywords: ["free add/subtract time","add/subtract time online","free add/subtract time online","add/subtract time tool","client-side add/subtract time","free online tools","privacy first","no upload","browser tool","ToolsAtZero"],
   openGraph: {
+    images: [{ url: "https://toolsatzero.com/og-image.png", width: 1200, height: 630 }],
     title: "Free Add/Subtract Time Online | 100% Private | ToolsAtZero",
     description: displayDescription,
     url: "https://toolsatzero.com/tools/time-calculator",
@@ -20,6 +22,7 @@ export const metadata: Metadata = {
     type: "website",
   },
   twitter: {
+    images: ["https://toolsatzero.com/og-image.png"],
     card: "summary_large_image",
     title: "Free Add/Subtract Time Online | 100% Private | ToolsAtZero",
     description: displayDescription,

@@ -9,10 +9,12 @@ const toolUrl = "/tools/json-formatter";
 const displayDescription = "Free beautify, validate, and minify JSON structures locally.";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://toolsatzero.com/tools/json-formatter" },
   title: "Free JSON Formatter & Validator Online | 100% Private | ToolsAtZero",
   description: displayDescription,
   keywords: ["free json formatter & validator","json formatter & validator online","free json formatter & validator online","json formatter & validator tool","client-side json formatter & validator","free online tools","privacy first","no upload","browser tool","ToolsAtZero"],
   openGraph: {
+    images: [{ url: "https://toolsatzero.com/og-image.png", width: 1200, height: 630 }],
     title: "Free JSON Formatter & Validator Online | 100% Private | ToolsAtZero",
     description: displayDescription,
     url: "https://toolsatzero.com/tools/json-formatter",
@@ -20,6 +22,7 @@ export const metadata: Metadata = {
     type: "website",
   },
   twitter: {
+    images: ["https://toolsatzero.com/og-image.png"],
     card: "summary_large_image",
     title: "Free JSON Formatter & Validator Online | 100% Private | ToolsAtZero",
     description: displayDescription,

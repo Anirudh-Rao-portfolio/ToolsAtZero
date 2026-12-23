@@ -9,10 +9,12 @@ const toolUrl = "/tools/base64-to-image";
 const displayDescription = "Free render Base64 strings into visual images and download them.";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://toolsatzero.com/tools/base64-to-image" },
   title: "Free Base64 to Image Online | 100% Private | ToolsAtZero",
   description: displayDescription,
   keywords: ["free base64 to image","base64 to image online","free base64 to image online","base64 to image tool","client-side base64 to image","free online tools","privacy first","no upload","browser tool","ToolsAtZero"],
   openGraph: {
+    images: [{ url: "https://toolsatzero.com/og-image.png", width: 1200, height: 630 }],
     title: "Free Base64 to Image Online | 100% Private | ToolsAtZero",
     description: displayDescription,
     url: "https://toolsatzero.com/tools/base64-to-image",
@@ -20,6 +22,7 @@ export const metadata: Metadata = {
     type: "website",
   },
   twitter: {
+    images: ["https://toolsatzero.com/og-image.png"],
     card: "summary_large_image",
     title: "Free Base64 to Image Online | 100% Private | ToolsAtZero",
     description: displayDescription,

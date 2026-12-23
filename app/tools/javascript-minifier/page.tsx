@@ -9,10 +9,12 @@ const toolUrl = "/tools/javascript-minifier";
 const displayDescription = "Free minify and compact JS script code structures locally.";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://toolsatzero.com/tools/javascript-minifier" },
   title: "Free JS Minifier Online | 100% Private | ToolsAtZero",
   description: displayDescription,
   keywords: ["free js minifier","js minifier online","free js minifier online","js minifier tool","client-side js minifier","free online tools","privacy first","no upload","browser tool","ToolsAtZero"],
   openGraph: {
+    images: [{ url: "https://toolsatzero.com/og-image.png", width: 1200, height: 630 }],
     title: "Free JS Minifier Online | 100% Private | ToolsAtZero",
     description: displayDescription,
     url: "https://toolsatzero.com/tools/javascript-minifier",
@@ -20,6 +22,7 @@ export const metadata: Metadata = {
     type: "website",
   },
   twitter: {
+    images: ["https://toolsatzero.com/og-image.png"],
     card: "summary_large_image",
     title: "Free JS Minifier Online | 100% Private | ToolsAtZero",
     description: displayDescription,

@@ -9,10 +9,12 @@ const toolUrl = "/tools/meta-tag-generator";
 const displayDescription = "Free generate SEO-optimized HTML header meta tag blocks.";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://toolsatzero.com/tools/meta-tag-generator" },
   title: "Free Meta Tag Generator Online | 100% Private | ToolsAtZero",
   description: displayDescription,
   keywords: ["free meta tag generator","meta tag generator online","free meta tag generator online","meta tag generator tool","client-side meta tag generator","free online tools","privacy first","no upload","browser tool","ToolsAtZero"],
   openGraph: {
+    images: [{ url: "https://toolsatzero.com/og-image.png", width: 1200, height: 630 }],
     title: "Free Meta Tag Generator Online | 100% Private | ToolsAtZero",
     description: displayDescription,
     url: "https://toolsatzero.com/tools/meta-tag-generator",
@@ -20,6 +22,7 @@ export const metadata: Metadata = {
     type: "website",
   },
   twitter: {
+    images: ["https://toolsatzero.com/og-image.png"],
     card: "summary_large_image",
     title: "Free Meta Tag Generator Online | 100% Private | ToolsAtZero",
     description: displayDescription,

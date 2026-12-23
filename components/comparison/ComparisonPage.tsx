@@ -282,7 +282,7 @@ export default function ComparisonPage({ comparison }: ComparisonPageProps) {
             {c.entityIds
               .flatMap((eid) => {
                 const entity = tools.filter(
-                  (t) => c.keywords.some((k) => t.name.toLowerCase().includes(k.split(" ")[0]))
+                  (t) => t.isReady && c.keywords.some((k) => t.name.toLowerCase().includes(k.split(" ")[0]))
                 );
                 return entity;
               })

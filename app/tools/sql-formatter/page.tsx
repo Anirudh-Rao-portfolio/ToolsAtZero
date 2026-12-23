@@ -9,10 +9,12 @@ const toolUrl = "/tools/sql-formatter";
 const displayDescription = "Free beautify and indent SQL queries with custom indentation levels.";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://toolsatzero.com/tools/sql-formatter" },
   title: "Free SQL Formatter Online | 100% Private | ToolsAtZero",
   description: displayDescription,
   keywords: ["free sql formatter","sql formatter online","free sql formatter online","sql formatter tool","client-side sql formatter","free online tools","privacy first","no upload","browser tool","ToolsAtZero"],
   openGraph: {
+    images: [{ url: "https://toolsatzero.com/og-image.png", width: 1200, height: 630 }],
     title: "Free SQL Formatter Online | 100% Private | ToolsAtZero",
     description: displayDescription,
     url: "https://toolsatzero.com/tools/sql-formatter",
@@ -20,6 +22,7 @@ export const metadata: Metadata = {
     type: "website",
   },
   twitter: {
+    images: ["https://toolsatzero.com/og-image.png"],
     card: "summary_large_image",
     title: "Free SQL Formatter Online | 100% Private | ToolsAtZero",
     description: displayDescription,

@@ -4,6 +4,8 @@ import { SchemaMarkup } from '@/components/schema-markup';
 import { AeoSection } from '@/components/aeo-section';
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
+  alternates: { canonical: "https://toolsatzero.com/tools/leap-year-checker" },
   title: 'Leap Year Checker — Instant Gregorian Year Checker',
   description: 'Check if any year is a leap year using the standard astronomical calendar rules. 100% client-side logic with modulo steps.',
 };

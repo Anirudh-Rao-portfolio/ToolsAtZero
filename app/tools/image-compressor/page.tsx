@@ -9,10 +9,12 @@ const toolUrl = "/tools/image-compressor";
 const displayDescription = "Free compress JPEG, PNG, and WebP files client-side inside canvas frames.";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://toolsatzero.com/tools/image-compressor" },
   title: "Free Image Compressor Online | 100% Private | ToolsAtZero",
   description: displayDescription,
   keywords: ["free image compressor","image compressor online","free image compressor online","image compressor tool","client-side image compressor","free online tools","privacy first","no upload","browser tool","ToolsAtZero"],
   openGraph: {
+    images: [{ url: "https://toolsatzero.com/og-image.png", width: 1200, height: 630 }],
     title: "Free Image Compressor Online | 100% Private | ToolsAtZero",
     description: displayDescription,
     url: "https://toolsatzero.com/tools/image-compressor",
@@ -20,6 +22,7 @@ export const metadata: Metadata = {
     type: "website",
   },
   twitter: {
+    images: ["https://toolsatzero.com/og-image.png"],
     card: "summary_large_image",
     title: "Free Image Compressor Online | 100% Private | ToolsAtZero",
     description: displayDescription,

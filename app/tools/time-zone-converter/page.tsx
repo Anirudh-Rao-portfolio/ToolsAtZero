@@ -9,10 +9,12 @@ const toolUrl = "/tools/time-zone-converter";
 const displayDescription = "Free convert date times across multiple regional global zones.";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://toolsatzero.com/tools/time-zone-converter" },
   title: "Free Time Zone Converter Online | 100% Private | ToolsAtZero",
   description: displayDescription,
   keywords: ["free time zone converter","time zone converter online","free time zone converter online","time zone converter tool","client-side time zone converter","free online tools","privacy first","no upload","browser tool","ToolsAtZero"],
   openGraph: {
+    images: [{ url: "https://toolsatzero.com/og-image.png", width: 1200, height: 630 }],
     title: "Free Time Zone Converter Online | 100% Private | ToolsAtZero",
     description: displayDescription,
     url: "https://toolsatzero.com/tools/time-zone-converter",
@@ -20,6 +22,7 @@ export const metadata: Metadata = {
     type: "website",
   },
   twitter: {
+    images: ["https://toolsatzero.com/og-image.png"],
     card: "summary_large_image",
     title: "Free Time Zone Converter Online | 100% Private | ToolsAtZero",
     description: displayDescription,

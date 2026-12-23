@@ -9,10 +9,12 @@ const toolUrl = "/tools/word-counter";
 const displayDescription = "Free analyze word counts, reading speeds, sentence stats, and density scores.";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://toolsatzero.com/tools/word-counter" },
   title: "Free Word Counter Online | 100% Private | ToolsAtZero",
   description: displayDescription,
   keywords: ["free word counter","word counter online","free word counter online","word counter tool","client-side word counter","free online tools","privacy first","no upload","browser tool","ToolsAtZero"],
   openGraph: {
+    images: [{ url: "https://toolsatzero.com/og-image.png", width: 1200, height: 630 }],
     title: "Free Word Counter Online | 100% Private | ToolsAtZero",
     description: displayDescription,
     url: "https://toolsatzero.com/tools/word-counter",
@@ -20,6 +22,7 @@ export const metadata: Metadata = {
     type: "website",
   },
   twitter: {
+    images: ["https://toolsatzero.com/og-image.png"],
     card: "summary_large_image",
     title: "Free Word Counter Online | 100% Private | ToolsAtZero",
     description: displayDescription,

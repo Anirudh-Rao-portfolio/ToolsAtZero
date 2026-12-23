@@ -24,6 +24,7 @@ export async function generateMetadata({ params }: ComparePageProps): Promise<Me
       canonical: `https://toolsatzero.com/compare/${slug}`,
     },
     openGraph: {
+    images: [{ url: "https://toolsatzero.com/og-image.png", width: 1200, height: 630 }],
       title: comparison.seoTitle,
       description: comparison.metaDescription,
       url: `https://toolsatzero.com/compare/${slug}`,
@@ -31,6 +32,7 @@ export async function generateMetadata({ params }: ComparePageProps): Promise<Me
       type: "article",
     },
     twitter: {
+    images: ["https://toolsatzero.com/og-image.png"],
       card: "summary_large_image",
       title: comparison.seoTitle,
       description: comparison.metaDescription,

@@ -9,10 +9,12 @@ const toolUrl = "/tools/remove-duplicate-lines";
 const displayDescription = "Free filter duplicate lines out of list arrays in browser memory frames.";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://toolsatzero.com/tools/remove-duplicate-lines" },
   title: "Free Remove Duplicate Lines Online | 100% Private | ToolsAtZero",
   description: displayDescription,
   keywords: ["free remove duplicate lines","remove duplicate lines online","free remove duplicate lines online","remove duplicate lines tool","client-side remove duplicate lines","free online tools","privacy first","no upload","browser tool","ToolsAtZero"],
   openGraph: {
+    images: [{ url: "https://toolsatzero.com/og-image.png", width: 1200, height: 630 }],
     title: "Free Remove Duplicate Lines Online | 100% Private | ToolsAtZero",
     description: displayDescription,
     url: "https://toolsatzero.com/tools/remove-duplicate-lines",
@@ -20,6 +22,7 @@ export const metadata: Metadata = {
     type: "website",
   },
   twitter: {
+    images: ["https://toolsatzero.com/og-image.png"],
     card: "summary_large_image",
     title: "Free Remove Duplicate Lines Online | 100% Private | ToolsAtZero",
     description: displayDescription,

@@ -9,10 +9,12 @@ const toolUrl = "/tools/pdf-extract-pages";
 const displayDescription = "Free isolate and save specific pages from your PDF file.";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://toolsatzero.com/tools/pdf-extract-pages" },
   title: "Free Extract Specific Pages Online | 100% Private | ToolsAtZero",
   description: displayDescription,
   keywords: ["free extract specific pages","extract specific pages online","free extract specific pages online","extract specific pages tool","client-side extract specific pages","free online tools","privacy first","no upload","browser tool","ToolsAtZero"],
   openGraph: {
+    images: [{ url: "https://toolsatzero.com/og-image.png", width: 1200, height: 630 }],
     title: "Free Extract Specific Pages Online | 100% Private | ToolsAtZero",
     description: displayDescription,
     url: "https://toolsatzero.com/tools/pdf-extract-pages",
@@ -20,6 +22,7 @@ export const metadata: Metadata = {
     type: "website",
   },
   twitter: {
+    images: ["https://toolsatzero.com/og-image.png"],
     card: "summary_large_image",
     title: "Free Extract Specific Pages Online | 100% Private | ToolsAtZero",
     description: displayDescription,

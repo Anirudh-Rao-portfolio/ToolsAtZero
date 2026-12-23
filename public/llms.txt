@@ -1,0 +1,27 @@
+# ToolsAtZero
+> Free online utilities for PDFs, images, documents, calculators, text, and developer workflows. Local browser processing wherever supported — no unnecessary file uploads.
+
+Website: https://toolsatzero.com
+Sitemap: https://toolsatzero.com/sitemap.xml
+Architecture: Static Next.js App Router (`output: "export"`). Core tools process files locally in browser memory (Canvas, Web Workers, WebAssembly, PDF.js, pdf-lib, Web Crypto).
+
+## Core Categories
+- PDF Tools (/pdf-tools): Merge, Split, Compress, Rotate PDF, PDF to Word (.docx with optional local Tesseract OCR), Word/Excel/PowerPoint to PDF, Invoice Generator, Universal eBook Converter (EPUB, MOBI, AZW, AZW3, FB2, CBZ, PDF).
+- Image & Document Tools (/image-tools): Compress, Resize, Crop, Rotate, Convert DPI, HEIC to JPG, Image OCR, Remove Background (optional model download on first use), Photo Enhancer, Passport Photo Maker, PAN/DL/Voter/Signature/Aadhaar tools.
+- Developer Tools (/developer-tools): JSON Formatter, JWT Decoder, Base64, Hash Generator, SQL Formatter, RegEx Tester, Random Password Generator (`crypto.getRandomValues`).
+- Text & Office Tools (/text-tools): Word Counter, Case Converter, CSV to JSON, CSV to Excel, Find & Replace, Text Diff Checker.
+- Web & SEO Tools (/web-tools): QR Code Generator (PNG/SVG/JPG), On-Page SEO Audit Tool, On-Page Keyword Analyzer, URL/HTML/CSS/JS Minifiers.
+- Time Tools (/time-tools): Epoch Converter, Time Zone Converter, Date Difference, Add/Subtract Time.
+- Calculators (/calculators): 50 finance, unit, date, health, and math calculators.
+
+## Policies & Entity Pages
+- About: https://toolsatzero.com/about
+- Contact & Bug Reports: https://toolsatzero.com/contact
+- Privacy Policy: https://toolsatzero.com/privacy-policy
+- Terms of Use: https://toolsatzero.com/terms
+
+## Privacy & Limitations
+- Core tools process files locally in browser memory without uploading documents to ToolsAtZero servers.
+- Optional OCR (`tesseract.js`) and AI background removal (`@huggingface/transformers`) download model or language files to your browser on first use.
+- Browser-only SEO/Keyword tools fetch only the public URL you submit (subject to CORS) or analyze pasted HTML locally; they do not fabricate search volumes or rankings.
+- ToolsAtZero is independent and not affiliated with any government agency (US Dept of State, Protean, UTIITSL, ECI, MoRTH).

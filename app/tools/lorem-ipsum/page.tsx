@@ -9,10 +9,12 @@ const toolUrl = "/tools/lorem-ipsum";
 const displayDescription = "Free generate mockup paragraphs, headings, and placeholder text loops.";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://toolsatzero.com/tools/lorem-ipsum" },
   title: "Free Lorem Ipsum Generator Online | 100% Private | ToolsAtZero",
   description: displayDescription,
   keywords: ["free lorem ipsum generator","lorem ipsum generator online","free lorem ipsum generator online","lorem ipsum generator tool","client-side lorem ipsum generator","free online tools","privacy first","no upload","browser tool","ToolsAtZero"],
   openGraph: {
+    images: [{ url: "https://toolsatzero.com/og-image.png", width: 1200, height: 630 }],
     title: "Free Lorem Ipsum Generator Online | 100% Private | ToolsAtZero",
     description: displayDescription,
     url: "https://toolsatzero.com/tools/lorem-ipsum",
@@ -20,6 +22,7 @@ export const metadata: Metadata = {
     type: "website",
   },
   twitter: {
+    images: ["https://toolsatzero.com/og-image.png"],
     card: "summary_large_image",
     title: "Free Lorem Ipsum Generator Online | 100% Private | ToolsAtZero",
     description: displayDescription,

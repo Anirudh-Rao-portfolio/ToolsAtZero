@@ -9,10 +9,12 @@ const toolUrl = "/tools/epoch-converter";
 const displayDescription = "Free convert Unix timestamps to local and UTC date formatting.";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://toolsatzero.com/tools/epoch-converter" },
   title: "Free Epoch Converter Online | 100% Private | ToolsAtZero",
   description: displayDescription,
   keywords: ["free epoch converter","epoch converter online","free epoch converter online","epoch converter tool","client-side epoch converter","free online tools","privacy first","no upload","browser tool","ToolsAtZero"],
   openGraph: {
+    images: [{ url: "https://toolsatzero.com/og-image.png", width: 1200, height: 630 }],
     title: "Free Epoch Converter Online | 100% Private | ToolsAtZero",
     description: displayDescription,
     url: "https://toolsatzero.com/tools/epoch-converter",
@@ -20,6 +22,7 @@ export const metadata: Metadata = {
     type: "website",
   },
   twitter: {
+    images: ["https://toolsatzero.com/og-image.png"],
     card: "summary_large_image",
     title: "Free Epoch Converter Online | 100% Private | ToolsAtZero",
     description: displayDescription,

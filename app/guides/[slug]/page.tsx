@@ -32,6 +32,7 @@ export async function generateMetadata({ params }: GuidePageProps): Promise<Meta
       canonical: `https://toolsatzero.com/guides/${slug}`,
     },
     openGraph: {
+    images: [{ url: "https://toolsatzero.com/og-image.png", width: 1200, height: 630 }],
       title: guide.seoTitle,
       description: guide.metaDescription,
       url: `https://toolsatzero.com/guides/${slug}`,
@@ -39,6 +40,7 @@ export async function generateMetadata({ params }: GuidePageProps): Promise<Meta
       type: "article",
     },
     twitter: {
+    images: ["https://toolsatzero.com/og-image.png"],
       card: "summary_large_image",
       title: guide.seoTitle,
       description: guide.metaDescription,

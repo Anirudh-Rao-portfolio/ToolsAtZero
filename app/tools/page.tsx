@@ -116,7 +116,7 @@ export default function AllToolsPage() {
                   </p>
                 </div>
                 <Link
-                  href={`/${cat.key === "calculator" ? "calculators" : `${cat.key}-tools`}`}
+                  href={`/${cat.key === "calculator" ? "calculators" : cat.key === "office" ? "text-tools" : `${cat.key}-tools`}`}
                   className="font-mono text-xs uppercase font-bold text-muted-foreground hover:text-black transition-colors shrink-0 flex items-center gap-1 hover:underline"
                 >
                   View Category Page <ArrowRight className="w-3 h-3" />

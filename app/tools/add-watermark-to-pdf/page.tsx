@@ -9,10 +9,12 @@ const toolUrl = "/tools/add-watermark-to-pdf";
 const displayDescription = "Free add text stamp watermarks over your PDF sheets for copyright protection.";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://toolsatzero.com/tools/add-watermark-to-pdf" },
   title: "Free Add Watermark Online | 100% Private | ToolsAtZero",
   description: displayDescription,
   keywords: ["free add watermark","add watermark online","free add watermark online","add watermark tool","client-side add watermark","free online tools","privacy first","no upload","browser tool","ToolsAtZero"],
   openGraph: {
+    images: [{ url: "https://toolsatzero.com/og-image.png", width: 1200, height: 630 }],
     title: "Free Add Watermark Online | 100% Private | ToolsAtZero",
     description: displayDescription,
     url: "https://toolsatzero.com/tools/add-watermark-to-pdf",
@@ -20,6 +22,7 @@ export const metadata: Metadata = {
     type: "website",
   },
   twitter: {
+    images: ["https://toolsatzero.com/og-image.png"],
     card: "summary_large_image",
     title: "Free Add Watermark Online | 100% Private | ToolsAtZero",
     description: displayDescription,

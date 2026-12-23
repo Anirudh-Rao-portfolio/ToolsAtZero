@@ -30,11 +30,13 @@ export function generateToolMetadata(config: ToolRegistryConfig): Metadata {
       url,
       siteName: "ToolsAtZero",
       type: "website",
+      images: [{ url: "https://toolsatzero.com/og-image.png", width: 1200, height: 630 }],
     },
     twitter: {
       card: "summary_large_image",
       title,
       description,
+      images: ["https://toolsatzero.com/og-image.png"],
     },
   };
 }

@@ -9,10 +9,12 @@ const toolUrl = "/tools/protect-pdf";
 const displayDescription = "Free encrypt and password-protect your PDF files 100% client-side.";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://toolsatzero.com/tools/protect-pdf" },
   title: "Free Protect PDF Online | 100% Private | ToolsAtZero",
   description: displayDescription,
   keywords: ["free protect pdf","protect pdf online","free protect pdf online","protect pdf tool","client-side protect pdf","free online tools","privacy first","no upload","browser tool","ToolsAtZero"],
   openGraph: {
+    images: [{ url: "https://toolsatzero.com/og-image.png", width: 1200, height: 630 }],
     title: "Free Protect PDF Online | 100% Private | ToolsAtZero",
     description: displayDescription,
     url: "https://toolsatzero.com/tools/protect-pdf",
@@ -20,6 +22,7 @@ export const metadata: Metadata = {
     type: "website",
   },
   twitter: {
+    images: ["https://toolsatzero.com/og-image.png"],
     card: "summary_large_image",
     title: "Free Protect PDF Online | 100% Private | ToolsAtZero",
     description: displayDescription,

@@ -4,6 +4,8 @@ import { SchemaMarkup } from '@/components/schema-markup';
 import { AeoSection } from '@/components/aeo-section';
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
+  alternates: { canonical: "https://toolsatzero.com/tools/url-parser" },
   title: 'URL Parser & Query Analyzer — Parse URLs Instantly',
   description: 'Parse URL parts, hostname parameters, and query parameters. Inspect and decode complex query strings safely client-side.',
 };

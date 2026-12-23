@@ -9,10 +9,12 @@ const toolUrl = "/tools/powerpoint-to-pdf";
 const displayDescription = "Free convert slide presentation formats (.pptx) to standard PDF pages.";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://toolsatzero.com/tools/powerpoint-to-pdf" },
   title: "Free PowerPoint to PDF Online | 100% Private | ToolsAtZero",
   description: displayDescription,
   keywords: ["free powerpoint to pdf","powerpoint to pdf online","free powerpoint to pdf online","powerpoint to pdf tool","client-side powerpoint to pdf","free online tools","privacy first","no upload","browser tool","ToolsAtZero"],
   openGraph: {
+    images: [{ url: "https://toolsatzero.com/og-image.png", width: 1200, height: 630 }],
     title: "Free PowerPoint to PDF Online | 100% Private | ToolsAtZero",
     description: displayDescription,
     url: "https://toolsatzero.com/tools/powerpoint-to-pdf",
@@ -20,6 +22,7 @@ export const metadata: Metadata = {
     type: "website",
   },
   twitter: {
+    images: ["https://toolsatzero.com/og-image.png"],
     card: "summary_large_image",
     title: "Free PowerPoint to PDF Online | 100% Private | ToolsAtZero",
     description: displayDescription,

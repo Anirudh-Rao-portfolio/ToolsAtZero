@@ -9,10 +9,12 @@ const toolUrl = "/tools/split-pdf";
 const displayDescription = "Free divide PDF documents into separate pages or custom range files.";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://toolsatzero.com/tools/split-pdf" },
   title: "Free Split PDF Online | 100% Private | ToolsAtZero",
   description: displayDescription,
   keywords: ["free split pdf","split pdf online","free split pdf online","split pdf tool","client-side split pdf","free online tools","privacy first","no upload","browser tool","ToolsAtZero"],
   openGraph: {
+    images: [{ url: "https://toolsatzero.com/og-image.png", width: 1200, height: 630 }],
     title: "Free Split PDF Online | 100% Private | ToolsAtZero",
     description: displayDescription,
     url: "https://toolsatzero.com/tools/split-pdf",
@@ -20,6 +22,7 @@ export const metadata: Metadata = {
     type: "website",
   },
   twitter: {
+    images: ["https://toolsatzero.com/og-image.png"],
     card: "summary_large_image",
     title: "Free Split PDF Online | 100% Private | ToolsAtZero",
     description: displayDescription,

@@ -4,6 +4,8 @@ import { SchemaMarkup } from '@/components/schema-markup';
 import { AeoSection } from '@/components/aeo-section';
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
+  alternates: { canonical: "https://toolsatzero.com/tools/http-headers" },
   title: 'HTTP Header Viewer Simulator — Inspect Headers Online',
   description: 'Inspect common request and response HTTP header formats. Test security headers and analyze cookie values safely client-side.',
 };

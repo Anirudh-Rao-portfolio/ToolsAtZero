@@ -9,10 +9,12 @@ const toolUrl = "/tools/sort-text-lines";
 const displayDescription = "Free sort lines alphabetically, numerically, reversely, or by length.";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://toolsatzero.com/tools/sort-text-lines" },
   title: "Free Sort Text Lines Online | 100% Private | ToolsAtZero",
   description: displayDescription,
   keywords: ["free sort text lines","sort text lines online","free sort text lines online","sort text lines tool","client-side sort text lines","free online tools","privacy first","no upload","browser tool","ToolsAtZero"],
   openGraph: {
+    images: [{ url: "https://toolsatzero.com/og-image.png", width: 1200, height: 630 }],
     title: "Free Sort Text Lines Online | 100% Private | ToolsAtZero",
     description: displayDescription,
     url: "https://toolsatzero.com/tools/sort-text-lines",
@@ -20,6 +22,7 @@ export const metadata: Metadata = {
     type: "website",
   },
   twitter: {
+    images: ["https://toolsatzero.com/og-image.png"],
     card: "summary_large_image",
     title: "Free Sort Text Lines Online | 100% Private | ToolsAtZero",
     description: displayDescription,

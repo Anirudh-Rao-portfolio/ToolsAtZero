@@ -9,10 +9,12 @@ const toolUrl = "/tools/word-to-pdf";
 const displayDescription = "Free convert standard Word documents (.docx) to high-fidelity PDF pages.";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://toolsatzero.com/tools/word-to-pdf" },
   title: "Free Word to PDF Online | 100% Private | ToolsAtZero",
   description: displayDescription,
   keywords: ["free word to pdf","word to pdf online","free word to pdf online","word to pdf tool","client-side word to pdf","free online tools","privacy first","no upload","browser tool","ToolsAtZero"],
   openGraph: {
+    images: [{ url: "https://toolsatzero.com/og-image.png", width: 1200, height: 630 }],
     title: "Free Word to PDF Online | 100% Private | ToolsAtZero",
     description: displayDescription,
     url: "https://toolsatzero.com/tools/word-to-pdf",
@@ -20,6 +22,7 @@ export const metadata: Metadata = {
     type: "website",
   },
   twitter: {
+    images: ["https://toolsatzero.com/og-image.png"],
     card: "summary_large_image",
     title: "Free Word to PDF Online | 100% Private | ToolsAtZero",
     description: displayDescription,

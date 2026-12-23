@@ -9,10 +9,12 @@ const toolUrl = "/tools/text-diff-checker";
 const displayDescription = "Free compare text blocks side-by-side to highlight line-by-line differences.";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://toolsatzero.com/tools/text-diff-checker" },
   title: "Free Text Diff Checker Online | 100% Private | ToolsAtZero",
   description: displayDescription,
   keywords: ["free text diff checker","text diff checker online","free text diff checker online","text diff checker tool","client-side text diff checker","free online tools","privacy first","no upload","browser tool","ToolsAtZero"],
   openGraph: {
+    images: [{ url: "https://toolsatzero.com/og-image.png", width: 1200, height: 630 }],
     title: "Free Text Diff Checker Online | 100% Private | ToolsAtZero",
     description: displayDescription,
     url: "https://toolsatzero.com/tools/text-diff-checker",
@@ -20,6 +22,7 @@ export const metadata: Metadata = {
     type: "website",
   },
   twitter: {
+    images: ["https://toolsatzero.com/og-image.png"],
     card: "summary_large_image",
     title: "Free Text Diff Checker Online | 100% Private | ToolsAtZero",
     description: displayDescription,

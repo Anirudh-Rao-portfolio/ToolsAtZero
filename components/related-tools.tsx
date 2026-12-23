@@ -45,7 +45,7 @@ export function RelatedTools({ currentSlug, category }: RelatedToolsProps) {
         {related.map((t) => (
           <Link
             key={t.slug}
-            href={`/tools/${t.slug}`}
+            href={t.href || `/tools/${t.slug}`}
             className="editorial-card flex flex-col justify-between p-4 border border-black hover:bg-accent hover:text-black transition-all duration-200"
           >
             <div className="space-y-2">

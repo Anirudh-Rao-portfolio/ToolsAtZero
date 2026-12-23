@@ -18,6 +18,7 @@ export const metadata: Metadata = {
     "no upload tools",
   ],
   openGraph: {
+    images: [{ url: "https://toolsatzero.com/og-image.png", width: 1200, height: 630 }],
     type: "website",
     title: "FAQ – Frequently Asked Questions | ToolsAtZero",
     description:
@@ -27,6 +28,7 @@ export const metadata: Metadata = {
     locale: "en_US",
   },
   twitter: {
+    images: ["https://toolsatzero.com/og-image.png"],
     card: "summary_large_image",
     title: "FAQ – Frequently Asked Questions | ToolsAtZero",
     description:

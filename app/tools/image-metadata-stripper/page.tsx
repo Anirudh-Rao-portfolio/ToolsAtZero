@@ -4,6 +4,8 @@ import { SchemaMarkup } from '@/components/schema-markup';
 import { AeoSection } from '@/components/aeo-section';
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
+  alternates: { canonical: "https://toolsatzero.com/tools/image-metadata-stripper" },
   title: 'Image Metadata Stripper — Free Online Tool',
   description: 'Remove EXIF, GPS, and meta tags from images for privacy. 100% client-side — your photos never leave your browser.',
 };

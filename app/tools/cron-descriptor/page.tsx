@@ -4,6 +4,8 @@ import { SchemaMarkup } from '@/components/schema-markup';
 import { AeoSection } from '@/components/aeo-section';
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
+  alternates: { canonical: "https://toolsatzero.com/tools/cron-descriptor" },
   title: 'Cron Expression Descriptor — Convert Cron to Human Readable English',
   description: 'Parse cron schedule expressions into plain English sentences. Verify your crontab schedule settings instantly. 100% local and client-side.',
 };

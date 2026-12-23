@@ -8,9 +8,9 @@ export function ComingSoon({ toolName, description }: ComingSoonProps) {
     <div className="mx-auto max-w-2xl px-4 py-20">
       <div className="editorial-panel p-8 sm:p-12 text-center space-y-6">
         {/* Tool name */}
-        <h1 className="text-3xl sm:text-4xl font-editorial text-foreground">
+        <h2 className="text-3xl sm:text-4xl font-editorial text-foreground">
           {toolName}
-        </h1>
+        </h2>
 
         {/* Coming Soon badge */}
         <div className="inline-block">

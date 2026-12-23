@@ -4,6 +4,8 @@ import { SchemaMarkup } from '@/components/schema-markup';
 import { AeoSection } from '@/components/aeo-section';
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
+  alternates: { canonical: "https://toolsatzero.com/tools/dns-lookup-simulator" },
   title: 'DNS Lookup Simulator — Free Online Tool',
   description: 'Simulate DNS propagation loops and record resolution paths. Trace recursive queries across Root, TLD, and Authoritative nameservers.',
 };

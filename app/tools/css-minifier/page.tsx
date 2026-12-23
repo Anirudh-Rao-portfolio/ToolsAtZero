@@ -9,10 +9,12 @@ const toolUrl = "/tools/css-minifier";
 const displayDescription = "Free compress CSS stylesheets by removing spacing rules and comments.";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://toolsatzero.com/tools/css-minifier" },
   title: "Free CSS Minifier Online | 100% Private | ToolsAtZero",
   description: displayDescription,
   keywords: ["free css minifier","css minifier online","free css minifier online","css minifier tool","client-side css minifier","free online tools","privacy first","no upload","browser tool","ToolsAtZero"],
   openGraph: {
+    images: [{ url: "https://toolsatzero.com/og-image.png", width: 1200, height: 630 }],
     title: "Free CSS Minifier Online | 100% Private | ToolsAtZero",
     description: displayDescription,
     url: "https://toolsatzero.com/tools/css-minifier",
@@ -20,6 +22,7 @@ export const metadata: Metadata = {
     type: "website",
   },
   twitter: {
+    images: ["https://toolsatzero.com/og-image.png"],
     card: "summary_large_image",
     title: "Free CSS Minifier Online | 100% Private | ToolsAtZero",
     description: displayDescription,

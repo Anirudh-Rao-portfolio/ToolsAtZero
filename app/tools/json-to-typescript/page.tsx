@@ -4,6 +4,8 @@ import { SchemaMarkup } from '@/components/schema-markup';
 import { AeoSection } from '@/components/aeo-section';
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
+  alternates: { canonical: "https://toolsatzero.com/tools/json-to-typescript" },
   title: 'JSON to TypeScript Transpiler — Convert JSON to TypeScript Interfaces',
   description: 'Convert JSON objects into clean, nested TypeScript interfaces instantly. Free, fast, and 100% client-side type generation.',
 };

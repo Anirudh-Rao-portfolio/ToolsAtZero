@@ -9,10 +9,12 @@ const toolUrl = "/tools/png-to-jpg";
 const displayDescription = "Free convert PNG images to JPEG format with custom quality sliders.";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://toolsatzero.com/tools/png-to-jpg" },
   title: "Free PNG to JPG Online | 100% Private | ToolsAtZero",
   description: displayDescription,
   keywords: ["free png to jpg","png to jpg online","free png to jpg online","png to jpg tool","client-side png to jpg","free online tools","privacy first","no upload","browser tool","ToolsAtZero"],
   openGraph: {
+    images: [{ url: "https://toolsatzero.com/og-image.png", width: 1200, height: 630 }],
     title: "Free PNG to JPG Online | 100% Private | ToolsAtZero",
     description: displayDescription,
     url: "https://toolsatzero.com/tools/png-to-jpg",
@@ -20,6 +22,7 @@ export const metadata: Metadata = {
     type: "website",
   },
   twitter: {
+    images: ["https://toolsatzero.com/og-image.png"],
     card: "summary_large_image",
     title: "Free PNG to JPG Online | 100% Private | ToolsAtZero",
     description: displayDescription,

@@ -9,10 +9,12 @@ const toolUrl = "/tools/csv-to-excel";
 const displayDescription = "Free convert comma-separated tables into Microsoft Excel spreadsheet (.xls) files.";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://toolsatzero.com/tools/csv-to-excel" },
   title: "Free CSV to Excel Online | 100% Private | ToolsAtZero",
   description: displayDescription,
   keywords: ["free csv to excel","csv to excel online","free csv to excel online","csv to excel tool","client-side csv to excel","free online tools","privacy first","no upload","browser tool","ToolsAtZero"],
   openGraph: {
+    images: [{ url: "https://toolsatzero.com/og-image.png", width: 1200, height: 630 }],
     title: "Free CSV to Excel Online | 100% Private | ToolsAtZero",
     description: displayDescription,
     url: "https://toolsatzero.com/tools/csv-to-excel",
@@ -20,6 +22,7 @@ export const metadata: Metadata = {
     type: "website",
   },
   twitter: {
+    images: ["https://toolsatzero.com/og-image.png"],
     card: "summary_large_image",
     title: "Free CSV to Excel Online | 100% Private | ToolsAtZero",
     description: displayDescription,

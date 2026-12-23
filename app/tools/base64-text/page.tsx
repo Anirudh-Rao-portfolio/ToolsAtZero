@@ -4,6 +4,8 @@ import { SchemaMarkup } from '@/components/schema-markup';
 import { AeoSection } from '@/components/aeo-section';
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
+  alternates: { canonical: "https://toolsatzero.com/tools/base64-text" },
   title: 'Base64 Text Decoder — Convert Base64 Streams Online',
   description: 'Decode Base64 encoded characters back into clean, readable UTF-8 text. 100% client-side decoding with complete security.',
 };

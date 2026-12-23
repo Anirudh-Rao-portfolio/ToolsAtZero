@@ -9,10 +9,12 @@ const toolUrl = "/tools/unlock-pdf";
 const displayDescription = "Free remove passwords and restriction blocks from PDF documents instantly.";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://toolsatzero.com/tools/unlock-pdf" },
   title: "Free Unlock PDF Online | 100% Private | ToolsAtZero",
   description: displayDescription,
   keywords: ["free unlock pdf","unlock pdf online","free unlock pdf online","unlock pdf tool","client-side unlock pdf","free online tools","privacy first","no upload","browser tool","ToolsAtZero"],
   openGraph: {
+    images: [{ url: "https://toolsatzero.com/og-image.png", width: 1200, height: 630 }],
     title: "Free Unlock PDF Online | 100% Private | ToolsAtZero",
     description: displayDescription,
     url: "https://toolsatzero.com/tools/unlock-pdf",
@@ -20,6 +22,7 @@ export const metadata: Metadata = {
     type: "website",
   },
   twitter: {
+    images: ["https://toolsatzero.com/og-image.png"],
     card: "summary_large_image",
     title: "Free Unlock PDF Online | 100% Private | ToolsAtZero",
     description: displayDescription,

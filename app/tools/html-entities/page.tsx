@@ -9,10 +9,12 @@ const toolUrl = "/tools/html-entities";
 const displayDescription = "Free encode special characters to HTML entities and decode them back.";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://toolsatzero.com/tools/html-entities" },
   title: "Free HTML Entity Encoder Online | 100% Private | ToolsAtZero",
   description: displayDescription,
   keywords: ["free html entity encoder","html entity encoder online","free html entity encoder online","html entity encoder tool","client-side html entity encoder","free online tools","privacy first","no upload","browser tool","ToolsAtZero"],
   openGraph: {
+    images: [{ url: "https://toolsatzero.com/og-image.png", width: 1200, height: 630 }],
     title: "Free HTML Entity Encoder Online | 100% Private | ToolsAtZero",
     description: displayDescription,
     url: "https://toolsatzero.com/tools/html-entities",
@@ -20,6 +22,7 @@ export const metadata: Metadata = {
     type: "website",
   },
   twitter: {
+    images: ["https://toolsatzero.com/og-image.png"],
     card: "summary_large_image",
     title: "Free HTML Entity Encoder Online | 100% Private | ToolsAtZero",
     description: displayDescription,

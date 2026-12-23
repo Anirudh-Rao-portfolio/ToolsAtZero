@@ -32,9 +32,9 @@
   --radius-lg: var(--radius);
   --radius-xl: calc(var(--radius) + 4px);
 
-  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
-  --font-serif: "Playfair Display", "Georgia", "Times New Roman", serif;
-  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --font-sans: var(--font-inter), "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-playfair-display), "Playfair Display", "Georgia", "Times New Roman", serif;
+  --font-mono: var(--font-jetbrains-mono), "JetBrains Mono", ui-monospace, monospace;
 }
 
 :root {
@@ -317,7 +317,7 @@ body {
 }
 
 .editorial-textarea::placeholder {
-  color: #888888;
+  color: #595959;
 }
 
 .editorial-textarea:focus {
@@ -368,4 +368,32 @@ body {
 ::-moz-selection {
   background: var(--neon);
   color: #000000;
+}
+
+/* ========================================
+   Reduced Motion (WCAG 2.3.3)
+   ======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .editorial-card:hover,
+  .group:hover .group-hover\:rotate-45 {
+    transform: none !important;
+  }
+
+  /* Stop continuous spinner rotation for reduced-motion users; rely on static icon + status text */
+  .animate-spin {
+    animation: none !important;
+  }
 }

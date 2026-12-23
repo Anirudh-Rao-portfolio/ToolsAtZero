@@ -9,10 +9,12 @@ const toolUrl = "/tools/compress-pdf";
 const displayDescription = "Free reduce the file size of PDF documents while maintaining visual resolution.";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://toolsatzero.com/tools/compress-pdf" },
   title: "Free Compress PDF Online | 100% Private | ToolsAtZero",
   description: displayDescription,
   keywords: ["free compress pdf","compress pdf online","free compress pdf online","compress pdf tool","client-side compress pdf","free online tools","privacy first","no upload","browser tool","ToolsAtZero"],
   openGraph: {
+    images: [{ url: "https://toolsatzero.com/og-image.png", width: 1200, height: 630 }],
     title: "Free Compress PDF Online | 100% Private | ToolsAtZero",
     description: displayDescription,
     url: "https://toolsatzero.com/tools/compress-pdf",
@@ -20,6 +22,7 @@ export const metadata: Metadata = {
     type: "website",
   },
   twitter: {
+    images: ["https://toolsatzero.com/og-image.png"],
     card: "summary_large_image",
     title: "Free Compress PDF Online | 100% Private | ToolsAtZero",
     description: displayDescription,

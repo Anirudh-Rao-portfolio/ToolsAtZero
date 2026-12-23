@@ -6,6 +6,9 @@ export const metadata: Metadata = {
   title: "Terms of Service | ToolsAtZero",
   description:
     "Review the Terms of Service for ToolsAtZero. Learn about our service rules, local processing boundaries, open source usage, liability disclaimers, and service policies.",
+  alternates: {
+    canonical: "https://toolsatzero.com/terms",
+  },
 };
 
 export default function TermsPage() {

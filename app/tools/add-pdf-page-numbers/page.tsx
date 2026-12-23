@@ -9,10 +9,12 @@ const toolUrl = "/tools/add-pdf-page-numbers";
 const displayDescription = "Free number PDF pages sequentially with custom positions and fonts.";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://toolsatzero.com/tools/add-pdf-page-numbers" },
   title: "Free Add Page Numbers Online | 100% Private | ToolsAtZero",
   description: displayDescription,
   keywords: ["free add page numbers","add page numbers online","free add page numbers online","add page numbers tool","client-side add page numbers","free online tools","privacy first","no upload","browser tool","ToolsAtZero"],
   openGraph: {
+    images: [{ url: "https://toolsatzero.com/og-image.png", width: 1200, height: 630 }],
     title: "Free Add Page Numbers Online | 100% Private | ToolsAtZero",
     description: displayDescription,
     url: "https://toolsatzero.com/tools/add-pdf-page-numbers",
@@ -20,6 +22,7 @@ export const metadata: Metadata = {
     type: "website",
   },
   twitter: {
+    images: ["https://toolsatzero.com/og-image.png"],
     card: "summary_large_image",
     title: "Free Add Page Numbers Online | 100% Private | ToolsAtZero",
     description: displayDescription,

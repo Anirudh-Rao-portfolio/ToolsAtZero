@@ -9,10 +9,12 @@ const toolUrl = "/tools/color-picker";
 const displayDescription = "Free extract color hex, rgb, and hsl codes from loaded image pixels.";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://toolsatzero.com/tools/color-picker" },
   title: "Free Color Picker Online | 100% Private | ToolsAtZero",
   description: displayDescription,
   keywords: ["free color picker","color picker online","free color picker online","color picker tool","client-side color picker","free online tools","privacy first","no upload","browser tool","ToolsAtZero"],
   openGraph: {
+    images: [{ url: "https://toolsatzero.com/og-image.png", width: 1200, height: 630 }],
     title: "Free Color Picker Online | 100% Private | ToolsAtZero",
     description: displayDescription,
     url: "https://toolsatzero.com/tools/color-picker",
@@ -20,6 +22,7 @@ export const metadata: Metadata = {
     type: "website",
   },
   twitter: {
+    images: ["https://toolsatzero.com/og-image.png"],
     card: "summary_large_image",
     title: "Free Color Picker Online | 100% Private | ToolsAtZero",
     description: displayDescription,

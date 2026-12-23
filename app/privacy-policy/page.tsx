@@ -6,6 +6,9 @@ export const metadata: Metadata = {
   title: "Privacy Policy | ToolsAtZero",
   description:
     "Review the Privacy Policy for ToolsAtZero. Learn about our local browser-side processing, analytics usage, cookie policy, and data security standards.",
+  alternates: {
+    canonical: "https://toolsatzero.com/privacy-policy",
+  },
 };
 
 export default function PrivacyPolicyPage() {

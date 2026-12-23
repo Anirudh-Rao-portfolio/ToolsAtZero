@@ -9,10 +9,12 @@ const toolUrl = "/tools/robots-txt-generator";
 const displayDescription = "Free create search engine crawler instruction sitemaps.";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://toolsatzero.com/tools/robots-txt-generator" },
   title: "Free Robots.txt Generator Online | 100% Private | ToolsAtZero",
   description: displayDescription,
   keywords: ["free robots.txt generator","robots.txt generator online","free robots.txt generator online","robots.txt generator tool","client-side robots.txt generator","free online tools","privacy first","no upload","browser tool","ToolsAtZero"],
   openGraph: {
+    images: [{ url: "https://toolsatzero.com/og-image.png", width: 1200, height: 630 }],
     title: "Free Robots.txt Generator Online | 100% Private | ToolsAtZero",
     description: displayDescription,
     url: "https://toolsatzero.com/tools/robots-txt-generator",
@@ -20,6 +22,7 @@ export const metadata: Metadata = {
     type: "website",
   },
   twitter: {
+    images: ["https://toolsatzero.com/og-image.png"],
     card: "summary_large_image",
     title: "Free Robots.txt Generator Online | 100% Private | ToolsAtZero",
     description: displayDescription,

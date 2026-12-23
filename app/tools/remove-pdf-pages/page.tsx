@@ -9,10 +9,12 @@ const toolUrl = "/tools/remove-pdf-pages";
 const displayDescription = "Free delete unnecessary pages from a PDF document locally.";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://toolsatzero.com/tools/remove-pdf-pages" },
   title: "Free Remove PDF Pages Online | 100% Private | ToolsAtZero",
   description: displayDescription,
   keywords: ["free remove pdf pages","remove pdf pages online","free remove pdf pages online","remove pdf pages tool","client-side remove pdf pages","free online tools","privacy first","no upload","browser tool","ToolsAtZero"],
   openGraph: {
+    images: [{ url: "https://toolsatzero.com/og-image.png", width: 1200, height: 630 }],
     title: "Free Remove PDF Pages Online | 100% Private | ToolsAtZero",
     description: displayDescription,
     url: "https://toolsatzero.com/tools/remove-pdf-pages",
@@ -20,6 +22,7 @@ export const metadata: Metadata = {
     type: "website",
   },
   twitter: {
+    images: ["https://toolsatzero.com/og-image.png"],
     card: "summary_large_image",
     title: "Free Remove PDF Pages Online | 100% Private | ToolsAtZero",
     description: displayDescription,

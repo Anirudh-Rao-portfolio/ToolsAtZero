@@ -9,10 +9,12 @@ const toolUrl = "/tools/image-resizer";
 const displayDescription = "Free adjust image heights and widths using local canvas scaling parameters.";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://toolsatzero.com/tools/image-resizer" },
   title: "Free Image Resizer Online | 100% Private | ToolsAtZero",
   description: displayDescription,
   keywords: ["free image resizer","image resizer online","free image resizer online","image resizer tool","client-side image resizer","free online tools","privacy first","no upload","browser tool","ToolsAtZero"],
   openGraph: {
+    images: [{ url: "https://toolsatzero.com/og-image.png", width: 1200, height: 630 }],
     title: "Free Image Resizer Online | 100% Private | ToolsAtZero",
     description: displayDescription,
     url: "https://toolsatzero.com/tools/image-resizer",
@@ -20,6 +22,7 @@ export const metadata: Metadata = {
     type: "website",
   },
   twitter: {
+    images: ["https://toolsatzero.com/og-image.png"],
     card: "summary_large_image",
     title: "Free Image Resizer Online | 100% Private | ToolsAtZero",
     description: displayDescription,

@@ -4,6 +4,8 @@ import { SchemaMarkup } from '@/components/schema-markup';
 import { AeoSection } from '@/components/aeo-section';
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
+  alternates: { canonical: "https://toolsatzero.com/tools/stopwatch-lap-recorder" },
   title: 'Stopwatch & Lap Recorder — High Precision Online Timer',
   description: 'Track elapsed and split times with microsecond accuracy using modern browser APIs. 100% client-side, offline-capable stopwatch.',
 };

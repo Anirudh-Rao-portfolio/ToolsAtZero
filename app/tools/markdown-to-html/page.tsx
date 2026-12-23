@@ -4,6 +4,8 @@ import { SchemaMarkup } from '@/components/schema-markup';
 import { AeoSection } from '@/components/aeo-section';
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
+  alternates: { canonical: "https://toolsatzero.com/tools/markdown-to-html" },
   title: 'Markdown to HTML Previewer — Free Online Tool',
   description:
     'Convert Markdown to HTML with live preview. Supports GFM (Flavored Markdown), tables, code blocks, and syntax highlighting. 100% client-side — your data never leaves your browser.',

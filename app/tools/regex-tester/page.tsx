@@ -9,10 +9,12 @@ const toolUrl = "/tools/regex-tester";
 const displayDescription = "Free test regular expressions with syntax highlights and match breakdowns.";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://toolsatzero.com/tools/regex-tester" },
   title: "Free RegEx Tester Online | 100% Private | ToolsAtZero",
   description: displayDescription,
   keywords: ["free regex tester","regex tester online","free regex tester online","regex tester tool","client-side regex tester","free online tools","privacy first","no upload","browser tool","ToolsAtZero"],
   openGraph: {
+    images: [{ url: "https://toolsatzero.com/og-image.png", width: 1200, height: 630 }],
     title: "Free RegEx Tester Online | 100% Private | ToolsAtZero",
     description: displayDescription,
     url: "https://toolsatzero.com/tools/regex-tester",
@@ -20,6 +22,7 @@ export const metadata: Metadata = {
     type: "website",
   },
   twitter: {
+    images: ["https://toolsatzero.com/og-image.png"],
     card: "summary_large_image",
     title: "Free RegEx Tester Online | 100% Private | ToolsAtZero",
     description: displayDescription,

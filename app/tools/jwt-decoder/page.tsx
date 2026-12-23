@@ -9,10 +9,12 @@ const toolUrl = "/tools/jwt-decoder";
 const displayDescription = "Free inspect JSON Web Tokens (JWT) payload, headers, and signatures locally.";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://toolsatzero.com/tools/jwt-decoder" },
   title: "Free JWT Decoder Online | 100% Private | ToolsAtZero",
   description: displayDescription,
   keywords: ["free jwt decoder","jwt decoder online","free jwt decoder online","jwt decoder tool","client-side jwt decoder","free online tools","privacy first","no upload","browser tool","ToolsAtZero"],
   openGraph: {
+    images: [{ url: "https://toolsatzero.com/og-image.png", width: 1200, height: 630 }],
     title: "Free JWT Decoder Online | 100% Private | ToolsAtZero",
     description: displayDescription,
     url: "https://toolsatzero.com/tools/jwt-decoder",
@@ -20,6 +22,7 @@ export const metadata: Metadata = {
     type: "website",
   },
   twitter: {
+    images: ["https://toolsatzero.com/og-image.png"],
     card: "summary_large_image",
     title: "Free JWT Decoder Online | 100% Private | ToolsAtZero",
     description: displayDescription,

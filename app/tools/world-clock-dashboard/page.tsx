@@ -4,6 +4,8 @@ import { SchemaMarkup } from '@/components/schema-markup';
 import { AeoSection } from '@/components/aeo-section';
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
+  alternates: { canonical: "https://toolsatzero.com/tools/world-clock-dashboard" },
   title: 'World Clock Dashboard — Live Global City Clocks',
   description: 'Monitor live local times and timezone offsets across global cities on a customizable dashboard. 100% client-side precision.',
 };
